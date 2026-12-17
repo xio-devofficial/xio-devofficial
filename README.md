@@ -1,10 +1,9 @@
 <p align="center">
   XIO-DEV
-
   Building Beyond Digital.
-
+  </p>
   We build digital experiences, custom software, and intelligent automation that help businesses move forward.
-</p>
+  
 ---
 
 What We Do
